@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #1e293b;
+  padding: 20px;
+}
+
+.heading {
+  color: #cffcf1;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.digital-timer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.timer-display-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 220px;
+  margin-bottom: 40px;
+}
+
+.elapsed-time-container {
+  text-align: center;
+}
+
+.elapsed-time {
+  color: #ffffff;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.timer-state {
+  color: #defafe;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin-top: 8px;
+}
+
+.controls-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.start-reset-container {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 32px;
+}
+
+.start-pause-btn,
+.reset-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  margin: 0 16px;
+}
+
+.btn-icon {
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+}
+
+.btn-text {
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}
+
+.set-timer-heading {
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.timer-limit-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.limit-btn {
+  background-color: transparent;
+  border: none;
+  color: #00d9f5;
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 16px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.limit-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.limit-value-container {
+  background-color: #defafe;
+  border-radius: 8px;
+  padding: 8px 24px;
+}
+
+.limit-value {
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+@media screen and (min-width: 768px) {
+  .digital-timer-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+  }
+
+  .timer-display-container {
+    width: 45%;
+    min-height: 280px;
+    margin-bottom: 0;
+  }
+
+  .controls-container {
+    width: 50%;
+  }
+}
