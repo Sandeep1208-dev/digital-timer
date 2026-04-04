@@ -54,7 +54,7 @@ digital-timer/
 ## 🚀 How to Run Locally
 
 1. Clone the repository:
-   git clone https://github.com/YOUR_USERNAME/digital-timer.git
+   git clone https://github.com/Sandeep1208-dev/digital-timer.git
 
 2. Open the project folder:
    cd digital-timer
